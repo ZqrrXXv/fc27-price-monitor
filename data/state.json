@@ -2,17 +2,17 @@
   "editions": {
     "standard": {
       "display_name": "Standard",
-      "lowest_seen": 34.99,
+      "lowest_seen": 27.99,
       "offers": {
         "16:epic": {
           "currency": "EUR",
-          "cut_pct": 0.0,
+          "cut_pct": 60.0,
           "first_seen": "2026-09-23T13:15:07+00:00",
           "in_stock": true,
-          "last_change": "2026-12-02T02:47:02+00:00",
-          "last_price": 69.99,
+          "last_change": "2026-12-11T05:55:38+00:00",
+          "last_price": 27.99,
           "launcher": "Epic",
-          "lowest_seen": 34.99,
+          "lowest_seen": 27.99,
           "miss_count": 0,
           "regular_price": 69.99,
           "shop": "Epic Game Store",
@@ -459,6 +459,33 @@
       "timestamp": "2026-12-04T04:25:25+00:00",
       "type": "alert",
       "url": "https://itad.link/01a0d5b3-ca55-710b-8e8e-d7d1fbd27519/?app=zqmdtd"
+    },
+    {
+      "currency": "EUR",
+      "edition": "standard",
+      "launcher": "Epic",
+      "new_price": 27.99,
+      "old_price": 69.99,
+      "shop": "Epic Game Store",
+      "timestamp": "2026-12-11T05:55:38+00:00",
+      "type": "price_observation",
+      "url": "https://itad.link/01a0d5c2-d827-72ab-99e8-8301575b2520/?app=zqmdtd"
+    },
+    {
+      "currency": "EUR",
+      "edition": "standard",
+      "launcher": "Epic",
+      "new_price": 27.99,
+      "old_price": 69.99,
+      "reasons": [
+        "budget",
+        "significant_drop",
+        "new_low"
+      ],
+      "shop": "Epic Game Store",
+      "timestamp": "2026-12-11T05:55:38+00:00",
+      "type": "alert",
+      "url": "https://itad.link/01a0d5c2-d827-72ab-99e8-8301575b2520/?app=zqmdtd"
     }
   ],
   "version": 1
