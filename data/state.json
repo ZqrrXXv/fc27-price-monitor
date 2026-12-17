@@ -21,13 +21,13 @@
         },
         "52:ea app": {
           "currency": "EUR",
-          "cut_pct": 0.0,
+          "cut_pct": 60.0,
           "first_seen": "2026-09-23T13:15:07+00:00",
           "in_stock": true,
-          "last_change": "2026-12-04T04:25:25+00:00",
-          "last_price": 69.99,
+          "last_change": "2026-12-17T19:45:58+00:00",
+          "last_price": 27.99,
           "launcher": "EA App",
-          "lowest_seen": 34.99,
+          "lowest_seen": 27.99,
           "miss_count": 0,
           "regular_price": 69.99,
           "shop": "EA Store",
@@ -72,11 +72,11 @@
         },
         "52:ea app": {
           "currency": "EUR",
-          "cut_pct": 0.0,
+          "cut_pct": 60.0,
           "first_seen": "2026-09-23T13:15:07+00:00",
           "in_stock": true,
-          "last_change": "2026-12-16T05:58:41+00:00",
-          "last_price": 99.99,
+          "last_change": "2026-12-17T19:45:58+00:00",
+          "last_price": 39.99,
           "launcher": "EA App",
           "lowest_seen": 39.99,
           "miss_count": 0,
@@ -534,6 +534,58 @@
       "timestamp": "2026-12-17T00:12:37+00:00",
       "type": "alert",
       "url": "https://itad.link/01a0d5c2-d828-72e0-b016-4fd20fdb2a30/?app=zqmdtd"
+    },
+    {
+      "currency": "EUR",
+      "edition": "standard",
+      "launcher": "EA App",
+      "new_price": 27.99,
+      "old_price": 69.99,
+      "shop": "EA Store",
+      "timestamp": "2026-12-17T19:45:58+00:00",
+      "type": "price_observation",
+      "url": "https://itad.link/01a0d5b0-4e71-7026-aed9-e30a262bd2ad/?app=zqmdtd"
+    },
+    {
+      "currency": "EUR",
+      "edition": "standard",
+      "launcher": "EA App",
+      "new_price": 27.99,
+      "old_price": 69.99,
+      "reasons": [
+        "budget",
+        "significant_drop"
+      ],
+      "shop": "EA Store",
+      "timestamp": "2026-12-17T19:45:58+00:00",
+      "type": "alert",
+      "url": "https://itad.link/01a0d5b0-4e71-7026-aed9-e30a262bd2ad/?app=zqmdtd"
+    },
+    {
+      "currency": "EUR",
+      "edition": "ultimate",
+      "launcher": "EA App",
+      "new_price": 39.99,
+      "old_price": 99.99,
+      "shop": "EA Store",
+      "timestamp": "2026-12-17T19:45:58+00:00",
+      "type": "price_observation",
+      "url": "https://itad.link/01a0d5b0-4e73-7338-a00f-fe0e6c22dd0d/?app=zqmdtd"
+    },
+    {
+      "currency": "EUR",
+      "edition": "ultimate",
+      "launcher": "EA App",
+      "new_price": 39.99,
+      "old_price": 99.99,
+      "reasons": [
+        "budget",
+        "significant_drop"
+      ],
+      "shop": "EA Store",
+      "timestamp": "2026-12-17T19:45:58+00:00",
+      "type": "alert",
+      "url": "https://itad.link/01a0d5b0-4e73-7338-a00f-fe0e6c22dd0d/?app=zqmdtd"
     }
   ],
   "version": 1
